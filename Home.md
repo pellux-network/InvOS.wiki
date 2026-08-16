@@ -11,7 +11,7 @@ worth of storage at one wired network and get a single searchable inventory back
 
 - **Repository:** [pellux-network/InvOS](https://github.com/pellux-network/InvOS)
 - **License:** MIT
-- **Current version:** 1.0.0 — deployed and live on a real server
+- **Latest release:** [![Release](https://img.shields.io/github/v/release/pellux-network/InvOS)](https://github.com/pellux-network/InvOS/releases/latest) — deployed and live on a real server
 - **Status:** [![CI](https://github.com/pellux-network/InvOS/actions/workflows/ci.yml/badge.svg)](https://github.com/pellux-network/InvOS/actions/workflows/ci.yml)
 
 ## What it does
