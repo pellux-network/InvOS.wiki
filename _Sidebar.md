@@ -1,9 +1,20 @@
 **[InvOS Wiki](Home)**
 
-- [Home](Home)
-- [User Guide](User-Guide)
-- [Developer Guide](Developer-Guide)
+**Getting started**
+- [Installation](Installation)
+- [Hardware Setup](Hardware-Setup)
+- [First-Run Setup](First-Run-Setup)
 
----
+**Using InvOS**
+- [Daily Use](Daily-Use)
+- [Crafting](Crafting)
+- [Keybindings](Keybindings)
+- [Status and Alerts](Status-and-Alerts)
 
-[GitHub repo](https://github.com/pellux-network/InvOS)
+**When things go wrong**
+- [Troubleshooting](Troubleshooting)
+- [Recovery](Recovery)
+
+**Contributing**
+- [Architecture](Architecture)
+- [Development](Development)
